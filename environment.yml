@@ -1,0 +1,12 @@
+name: dgm-facegen
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+  - pip
+  - pip:
+      # Install a CUDA PyTorch build separately if this resolves to CPU-only torch.
+      # StyleGAN2-ADA custom CUDA ops also need MSVC cl.exe and CUDA Toolkit nvcc on PATH.
+      # Diffusers DDPM fallback also uses packages from requirements.txt.
+      - -r requirements.txt

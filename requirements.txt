@@ -1,0 +1,21 @@
+# For GPU training on Windows, install the CUDA PyTorch build from:
+# https://pytorch.org/get-started/locally/
+# Plain PyPI installs may resolve to CPU-only builds.
+# StyleGAN2-ADA custom CUDA ops also need a working compiler toolchain
+# such as Visual Studio Build Tools cl.exe plus CUDA Toolkit nvcc.
+torch
+torchvision
+numpy
+pillow
+tqdm
+pyyaml
+scipy
+click
+requests
+psutil
+ninja
+imageio
+imageio-ffmpeg
+diffusers
+accelerate
+safetensors

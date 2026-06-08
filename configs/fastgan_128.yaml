@@ -1,0 +1,41 @@
+project:
+  name: dgm-spring-2026-face-generation
+  backend: fastgan_lite
+
+data:
+  source_folder: data/raw_faces
+  resolution: 128
+
+training:
+  outdir: outputs/fastgan_runs/fastgan_128
+  batch: 16
+  steps: 50000
+  lr_g: 0.0002
+  lr_d: 0.0002
+  z_dim: 256
+  base_channels: 64
+  max_channels: 512
+  use_sle: true
+  augment: color,translation,cutout
+  seed: 20260515
+  num_workers: 0
+  save_every: 1000
+  latest_every: 100
+  preview_every: 500
+  preview_images: 64
+
+generation:
+  checkpoint: outputs/fastgan_runs/fastgan_128/checkpoint_final.pt
+  preview_output: outputs/fastgan_runs/fastgan_128/preview_manual.png
+  final_preview_outdir: outputs/final_fastgan_preview_images
+  submission_outdir: outputs/final_fastgan_submission_images
+  num_images: 1000
+  seed: 20260515
+  batch: 32
+  z_scale: 1.0
+  use_ema: true
+
+submission:
+  output_zip: outputs/final_submission_fastgan.zip
+  expected_images: 1000
+  recommended_resolution: 128

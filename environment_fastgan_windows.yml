@@ -1,0 +1,20 @@
+name: dgm-facegen
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+  - pip
+  - pip:
+      - torch
+      - torchvision
+      - numpy
+      - pillow
+      - tqdm
+      - pyyaml
+      - scipy
+
+# Windows note:
+# Install a CUDA-enabled PyTorch build from the official PyTorch selector
+# if `torch.cuda.is_available()` is False. FastGAN itself does not require
+# StyleGAN2-ADA custom CUDA/C++ extensions, cl.exe, nvcc, bias_act, or upfirdn2d.

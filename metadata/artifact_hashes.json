@@ -1,0 +1,83 @@
+{
+  "checkpoint": {
+    "included": true,
+    "package_path": "checkpoints/checkpoint_final.pt",
+    "sha256": "bf12a871aba59e8a235df2a1ed061554ffdf0902673ec029a9d0e77daa878f46",
+    "size_bytes": 441718956,
+    "size_mb": 421.256,
+    "source_path": "C:\\Users\\WMNL\\Documents\\New project\\facegen_challenge\\outputs\\fastgan_runs\\fastgan_128\\checkpoint_final.pt",
+    "under_5gb": true
+  },
+  "config": {
+    "sha256": "ac3866fdfa05295857a653a27d856380bb16539d1a6008c6314e51832be7e221",
+    "source_path": "C:\\Users\\WMNL\\Documents\\New project\\facegen_challenge\\configs\\fastgan_128.yaml"
+  },
+  "created_utc": "2026-06-08T05:45:12+00:00",
+  "final_generation": {
+    "batch_size": 32,
+    "num_images": 1000,
+    "resolution": 128,
+    "seed": 20260515,
+    "use_ema": false,
+    "z_scale": 1.15
+  },
+  "final_result": {
+    "FID": 85.4896,
+    "IS": 3.4961,
+    "KID": 0.0556,
+    "TopPR": 0.7687
+  },
+  "generated_images_copied": 0,
+  "include_generated_images": false,
+  "metadata": {
+    "sha256": "ba5c93e956c4771265a8ce870af29d9e0943f17d2eac373eb24e3d722712449a",
+    "source_path": "C:\\Users\\WMNL\\Documents\\New project\\facegen_challenge\\outputs\\candidate_clean_z115_seed20260515_raw\\metadata.json"
+  },
+  "missing_optional_files": [],
+  "package_files": {
+    "README_REPRODUCE.md": "7148079cdaed49fd6294b587f9d061980b44d1f04d2019c5ccfa631760c8b4bc",
+    "checkpoints/checkpoint_final.pt": "bf12a871aba59e8a235df2a1ed061554ffdf0902673ec029a9d0e77daa878f46",
+    "configs/fastgan_128.yaml": "ac3866fdfa05295857a653a27d856380bb16539d1a6008c6314e51832be7e221",
+    "environment.yml": "cae40f9b5679fce1bc0868d08623e2d6ac1fe63df7703a4d97ae037d661b46b4",
+    "environment_fastgan_windows.yml": "a30239ead290e7886b47fd158a68f75308cc1983cbd8f88ae3ae2a077ce1c9b0",
+    "metadata/artifact_hashes.json": "df4497791cb6d1b3b7c474163b510d0b603be8f817c3915b580f00c34e960cf6",
+    "metadata/artifact_hashes_existing.json": "e1c594298c76af18028ee15aebdda3266fc26396a783ed48bf24d0cfd805abfb",
+    "metadata/fastgan_score_log.csv": "b5eef2115644e9d58f754e4a26fbba823af4d8a6c772168a0d52c2599ad95219",
+    "metadata/final_selection.json": "3d42e896ca64396d13f98a51db40c37b24a8c008b7a25b8e3488c4de29bdaaa8",
+    "metadata/metadata.json": "ba5c93e956c4771265a8ce870af29d9e0943f17d2eac373eb24e3d722712449a",
+    "metadata/submission_registry/.gitkeep": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+    "metadata/submission_registry/baseline_seed20260515_z10_ema.json": "87a9a0f5f9faf66650e5d240e06a172794ee6ab8d7bce2eef6632cb138d9db25",
+    "metadata/submission_registry/fastgan_submission_registry.csv": "0bc0b6ef229bb42ea251a8e0fa25749fa25bd8e4714feb515c28ef5a630c475f",
+    "metadata/submission_registry/submission_registry.csv": "1d05f01517aa88a0387f62ad1296c2225f50c14ccdd3fec4fcaf26da1e05a0f3",
+    "report_assets/fastgan_results_table.md": "c61c824732ab63fbf78ee0886e37749a3be17a256341da5f08ac2be2708027b5",
+    "report_assets/final_model_summary.md": "85a3adfe187901afdba0abf3a3ceafcba12fc3208fc5b91fd6112a1122d7e8df",
+    "report_assets/final_reproducibility_checklist.md": "be567bd9ae1da7a12cf9056bdadee5b6467677b82f41a66b42dc3f8270ea77be",
+    "requirements.txt": "b207096df5d91399ef0f8cde5bc826c7fd0aea5b18b5ab3ac5e682690da5ba33",
+    "scripts/generate_fastgan_candidate_submission.py": "05e4ec1f4b34eb2c0ba7def2542b409f9a6ad452cc0bfcfc6b8f662926cf3d60",
+    "scripts/generate_final_fastgan_submission.py": "a23fbabdd954acfc430513e55358a77ed50b7b09205b0449fc55f9be0c9f740e",
+    "scripts/hash_final_artifacts.py": "e44e4775f4bc8e68690d6c395cfb9bfbcf3681eac5dc24da0d1c22dba13a3746",
+    "scripts/make_submission_zip.py": "ef3951bcf17513dce87e87374ae381bb45037214d965ed8d783d89079417bb4d",
+    "scripts/package_fastgan_final_code.py": "4c4d1dd4d2143fb9ec1465749d8329a6b1146db7473797a18d5bef83d990dff6",
+    "scripts/validate_fastgan_final_code_package.py": "8e2116bb7b06e8d6fd835d4200375a7a20457e79f256a48e79854eeabc00fdbf",
+    "scripts/validate_submission.py": "96a502443b1cef8dd6c1b207e0820caf0113dd512edea62d86ef06fb78b16a11",
+    "scripts/verify_fastgan_reproducibility.py": "16f97f9898c58b9cb8f43d0a3e82b2f9f4a5d9033bbd3e958d9ccd38e6ea5f27",
+    "src/facegen/__init__.py": "b7c6db68c62d85f76e0de2273494309b4d127b66bc840c34189fd9b88c2499d5",
+    "src/facegen/config.py": "e04593f60daba1455ddd4a18bbb0f3e52acaa21bb6e415d5fe957f4f8b5f2d7d",
+    "src/facegen/diffusers_ddpm_backend.py": "eea58a72e7218b40120a9fe9bd3a293a4cc1a54534d61be2be893fc9c30b1b89",
+    "src/facegen/face_ddpm_backend.py": "78ecf8617c60d13ee58efb44e2a7b32af8ea7ff176ae681c49b0d0f940bd4861",
+    "src/facegen/fastgan_generation.py": "4b786a9b7e2206d25b472df4863c8cac4afa54cbcd260e6d1f257086bf190131",
+    "src/facegen/fastgan_models.py": "b0392cb5bc2d263aa6e4314e273d1e7c58ab234358bf5ced31e6ec9972e98530",
+    "src/facegen/fastgan_training.py": "4c3e7723b578176cfef3603b836b6d85ef6b42a097ce3b0b0cf1e055be1fd7c0",
+    "src/facegen/flow_matching_backend.py": "431599d85142a8f33e917cb5a720e40260b40df92f2bea2192c455a3d14ae449",
+    "src/facegen/image_utils.py": "fc2b83173046a17d45c4b36445b161a4a8444256180782b5c13ee9d49feef591",
+    "src/facegen/io_utils.py": "4c6b4ab90003d785f1b0bced1270b9221feede823a51ae5b0c2d1e7d2b6895b6",
+    "src/facegen/projectedgan_generation.py": "81f3281a022fb938142e1a3844d59980369255bbf31f394002619b158a8c9664",
+    "src/facegen/projectedgan_models.py": "313c3afae3ae7f0f3263e1270afd8149b0d83c1d903899e0cdf6910cf03c4bd8",
+    "src/facegen/sd_lora_utils.py": "b365136c254e30a161a6f6646ab67b0a8064ac1c7483735d4c1c22c23566bc47",
+    "src/facegen/seed.py": "8cf4e436aaa53ad44d02c4cda7955c76cbe224dadc0fefbdaa4f6c68fcc32297",
+    "src/facegen/stylegan2_ada_backend.py": "3a04f37cf4f4bf913cc2e6c30d0e52f25bfdd21ca62335268b53a71d633154d7",
+    "src/facegen/validation.py": "8afb6561a69431fc16031e309bd5edb3f2597a0b1eb25d9c6a02fa9874337d48",
+    "src/facegen/zip_utils.py": "6c5c8a309997fddb637d77d482383763c6a9ff6157412e9ee2f0640054cd4833"
+  },
+  "raw_training_images_included": false
+}
